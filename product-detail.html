@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="product-page-title">Product Detail | Stylish Finds</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="theme-dark">
+    <header class="header">
+        <div class="container">
+            <nav class="navbar subtle-glass-effect">
+                <a href="index.html" class="logo">StylishFinds</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="hover-effect">Home</a></li>
+                    <li><a href="products.html" class="hover-effect">Shop</a></li>
+                    <li><a href="about.html" class="hover-effect">About</a></li>
+                    <li><a href="contact.html" class="hover-effect">Contact</a></li>
+                    <li>
+                        <a href="cart.html" class="hover-effect nav-cart-link" id="nav-cart-link">
+                            Cart <span class="cart-count" id="cart-count-nav">0</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="nav-icons">
+                    <button id="theme-toggle" class="theme-toggle magnetic-btn">
+                        
+                    </button>
+                    <a href="products.html" class="search-icon hover-effect magnetic-btn" id="header-search-icon"><i class="fas fa-search"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-detail-section section-spacing scroll-animate fade-in">
+            <div class="container product-detail-container subtle-card">
+                <div class="product-image-gallery scroll-animate fade-in-left">
+                    <div class="main-image-wrapper subtle-border" id="product-main-image-wrapper">
+                        <img src="https://via.placeholder.com/600x600/2A2A4A/B0C4DE?text=Product+Image" alt="Product Image" id="product-main-image" class="zoom-target">
+                    </div>
+                    <div class="thumbnail-gallery" id="thumbnail-gallery">
+                        <!-- Thumbnails can be added here by JS -->
+                    </div>
+                </div>
+                <div class="product-info scroll-animate fade-in-right">
+                    <h1 id="product-name">Product Name</h1>
+                    <p class="product-category" id="product-category">Category</p>
+                    <p class="product-price" id="product-price">₹0.00</p>
+                    <p class="product-description" id="product-description">Short description of the product goes here. This is a placeholder text that will be replaced by actual product data.</p>
+                    
+                    <div class="product-variants" id="product-variants">
+                        <!-- Variant selectors like size/color will be generated here by JS -->
+                    </div>
+
+                    <div class="product-options">
+                        <div class="quantity-selector">
+                            <label for="quantity">Quantity:</label>
+                            <input type="number" id="quantity" value="1" min="1" class="subtle-input">
+                        </div>
+                        <button class="btn btn-primary magnetic-btn" id="add-to-cart-btn">Add to Cart <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                    <div class="product-meta">
+                        <p><strong>SKU:</strong> <span id="product-sku">P001</span></p>
+                        <p><strong>Availability:</strong> <span class="available-text">In Stock</span></p>
+                        <div id="additional-details"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-products section-spacing bg-subtle-gradient scroll-animate fade-in-up">
+            <div class="container">
+                <h2 class="section-title">You Might Also Like</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track" id="related-products-grid">
+                        <!-- Related products will be loaded here by JavaScript -->
+                    </div>
+                    <button class="carousel-btn prev magnetic-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-btn next magnetic-btn"><i class="fas fa-chevron-right"></i></i class="fas fa-chevron-left"></i></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>StylishFinds</h3>
+                    <p>Your destination for modern design and quality products.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html" class="hover-effect">Home</a></li>
+                        <li><a href="products.html" class="hover-effect">Shop</a></li>
+                        <li><a href="about.html" class="hover-effect">About Us</a></li>
+                        <li><a href="contact.html" class="hover-effect">Contact Us</a></li>
+                        <li><a href="cart.html" class="hover-effect">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#" class="hover-effect">FAQ</a></li>
+                        <li><a href="#" class="hover-effect">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover-effect">Privacy Policy</a></li>
+                        <li><a href="#" class="hover-effect">Terms of Service</a></li>
+                        <li><a href="admin-add-product.html" class="hover-effect">Admin: Manage Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="hover-effect"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover-effect"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover-effect"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover-effect"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> StylishFinds. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/product-detail.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initScrollAnimations();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Home | Stylish Finds</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="theme-dark">
+    <header class="header">
+        <div class="container">
+            <nav class="navbar subtle-glass-effect">
+                <a href="index.html" class="logo">StylishFinds</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="hover-effect active">Home</a></li>
+                    <li><a href="products.html" class="hover-effect">Shop</a></li>
+                    <li><a href="about.html" class="hover-effect">About</a></li>
+                    <li><a href="contact.html" class="hover-effect">Contact</a></li>
+                    <li>
+                        <a href="cart.html" class="hover-effect nav-cart-link" id="nav-cart-link">
+                            Cart <span class="cart-count" id="cart-count-nav">0</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="nav-icons">
+                    <button id="theme-toggle" class="theme-toggle magnetic-btn">
+                        
+                    </button>
+                    <a href="products.html" class="search-icon hover-effect magnetic-btn" id="header-search-icon"><i class="fas fa-search"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section parallax-bg">
+            <div class="particle-bg">
+                <canvas id="hero-particles"></canvas>
+            </div>
+            <div class="container hero-content-wrapper">
+                <div class="hero-content fade-in-up">
+                    <h1>Discover Your Signature Style</h1>
+                    <p class="fade-in-up delay-1">Explore our curated collection of modern, high-quality products designed for the contemporary individual.</p>
+                    <a href="products.html" class="btn btn-primary magnetic-btn fade-in-up delay-2">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="hero-floating-products">
+                    <div class="floating-card product-card tilt-effect subtle-border" data-id="p001">
+                        <a href="product-detail.html?id=p001">
+                            <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Rockerz_650_pp_renders_main_banner.124.png?v=1740735495" alt="Wireless Headphones">
+                            <h3>Wireless Noise-Cancelling Headphones</h3>
+                        </a>
+                        <p class="product-price">₹19,999.00</p>
+                    </div>
+                    <div class="floating-card product-card tilt-effect subtle-border delay-1" data-id="p003">
+                        <a href="product-detail.html?id=p003">
+                            <img src="https://s3.ap-south-1.amazonaws.com/brandbuddiez.com//69/img/product/45/530//1.webp" alt="AI Security Camera">
+                            <h3>Smart Home Security Camera</h3>
+                        </a>
+                        <p class="product-price">₹27,999.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-products section-spacing scroll-animate fade-in-up">
+            <div class="container">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="product-grid" id="featured-products-grid">
+                    <!-- Featured products will be loaded here by JavaScript -->
+                </div>
+                <div class="text-center">
+                    <a href="products.html" class="btn btn-secondary magnetic-btn">View All Products <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories section-spacing bg-subtle-gradient scroll-animate fade-in-up">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="category-grid">
+                    <a href="products.html?category=electronics" class="category-card subtle-border category-hover-effect">
+                        <img src="https://www.shutterstock.com/image-illustration/group-home-appliances-consumer-electronics-600nw-2451385301.jpg" alt="Electronics">
+                        <h3>Electronics</h3>
+                    </a>
+                    <a href="products.html?category=apparel" class="category-card subtle-border category-hover-effect delay-1">
+                        <img src="https://affine.ai/wp-content/uploads/2022/03/product_life_cycle_apparel_featured_blog.jpg" alt="Apparel">
+                        <h3>Apparel</h3>
+                    </a>
+                    <a href="products.html?category=home-goods" class="category-card subtle-border category-hover-effect delay-2">
+                        <img src="https://www.syte.ai/wp-content/uploads/2022/12/cover-10.jpg" alt="Home Goods">
+                        <h3>Home Goods</h3>
+                    </a>
+                    <a href="products.html?category=accessories" class="category-card subtle-border category-hover-effect delay-3">
+                        <img src="https://img.freepik.com/free-photo/top-view-accessoires-travel-with-women-clothing-concept-white-mobilephone-watch-bag-hat-map-camera-necklace-trousers-sunglasses-white-wood-table_1921-106.jpg" alt="Accessories">
+                        <h3>Accessories</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col fade-in-up">
+                    <h3>StylishFinds</h3>
+                    <p>Your destination for modern design and quality products.</p>
+                </div>
+                <div class="footer-col fade-in-up delay-1">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html" class="hover-effect">Home</a></li>
+                        <li><a href="products.html" class="hover-effect">Shop</a></li>
+                        <li><a href="about.html" class="hover-effect">About Us</a></li>
+                        <li><a href="contact.html" class="hover-effect">Contact Us</a></li>
+                        <li><a href="cart.html" class="hover-effect">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col fade-in-up delay-2">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#" class="hover-effect">FAQ</a></li>
+                        <li><a href="#" class="hover-effect">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover-effect">Privacy Policy</a></li>
+                        <li><a href="#" class="hover-effect">Terms of Service</a></li>
+                        <li><a href="admin-add-product.html" class="hover-effect">Admin: Manage Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col fade-in-up delay-3">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="hover-effect"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover-effect"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover-effect"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover-effect"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> StylishFinds. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const featuredProductsGrid = document.getElementById('featured-products-grid');
+            // Use getAllProducts() to include dynamically added products
+            const allProducts = getAllProducts();
+            const featuredProducts = allProducts.filter(p => p.featured).slice(0, 4); 
+
+            featuredProducts.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.classList.add('product-card', 'subtle-border', 'tilt-effect', 'scroll-animate', 'fade-in-up');
+                productCard.innerHTML = `
+                    <a href="product-detail.html?id=${product.id}">
+                        <img src="${product.image}" alt="${product.name}">
+                        <h3>${product.name}</h3>
+                    </a>
+                    <p class="product-category">${categoryDisplayNames[product.category] || product.category.replace(/-/g, ' ').split(' ').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ')}</p>
+                    <p class="product-price">₹${product.price.toFixed(2)}</p>
+                    <button class="btn btn-primary btn-add-to-cart magnetic-btn" data-id="${product.id}">Add to Cart <i class="fas fa-cart-plus"></i></button>
+                `;
+                featuredProductsGrid.appendChild(productCard);
+            });
+
+            initScrollAnimations();
+            initMagneticButtons();
+            initTiltEffects();
+            initParticles('hero-particles');
+        });
+    </script>
+</body>
+</html>
